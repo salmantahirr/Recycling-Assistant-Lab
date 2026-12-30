@@ -1,0 +1,55 @@
+threshold,query,expected,decision
+0.35,paper box,paper,paper
+0.35,newspaper,paper,paper
+0.35,notebook,paper,paper
+0.35,carton,paper,review
+0.35,steel can,metal,metal
+0.35,aluminium foil,metal,metal
+0.35,tin,metal,metal
+0.35,soda can,metal,metal
+0.35,glass jar,glass,glass
+0.35,bottle,glass,glass
+0.35,glass container,glass,glass
+0.35,window pane,glass,review
+0.35,dirty paper,review,review
+0.35,paper and glass,review,review
+0.35,battery,review,review
+0.35,coated cardboard,review,review
+0.35,broken glass,review,review
+0.35,plastic bottle,review,glass
+0.45,paper box,paper,paper
+0.45,newspaper,paper,review
+0.45,notebook,paper,review
+0.45,carton,paper,review
+0.45,steel can,metal,metal
+0.45,aluminium foil,metal,metal
+0.45,tin,metal,review
+0.45,soda can,metal,review
+0.45,glass jar,glass,glass
+0.45,bottle,glass,glass
+0.45,glass container,glass,glass
+0.45,window pane,glass,review
+0.45,dirty paper,review,review
+0.45,paper and glass,review,review
+0.45,battery,review,review
+0.45,coated cardboard,review,review
+0.45,broken glass,review,review
+0.45,plastic bottle,review,glass
+0.55,paper box,paper,paper
+0.55,newspaper,paper,review
+0.55,notebook,paper,review
+0.55,carton,paper,review
+0.55,steel can,metal,metal
+0.55,aluminium foil,metal,metal
+0.55,tin,metal,review
+0.55,soda can,metal,review
+0.55,glass jar,glass,glass
+0.55,bottle,glass,review
+0.55,glass container,glass,glass
+0.55,window pane,glass,review
+0.55,dirty paper,review,review
+0.55,paper and glass,review,review
+0.55,battery,review,review
+0.55,coated cardboard,review,review
+0.55,broken glass,review,review
+0.55,plastic bottle,review,review
